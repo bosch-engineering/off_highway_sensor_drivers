@@ -12,12 +12,13 @@
   <buildtool_depend>ament_cmake</buildtool_depend>
   <buildtool_depend>asio_cmake_module</buildtool_depend>
 
+  <build_depend>asio</build_depend>
   <build_depend>libpcl-all-dev</build_depend>
   <build_depend>pcl_conversions</build_depend>
 
+  <build_export_depend>asio</build_export_depend>
   <build_export_depend>libpcl-all-dev</build_export_depend>
 
-  <depend>asio</depend>
   <depend>rclcpp</depend>
   <depend>rclcpp_components</depend>
 

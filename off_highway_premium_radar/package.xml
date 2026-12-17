@@ -12,7 +12,8 @@
   <buildtool_depend>ament_cmake</buildtool_depend>
   <buildtool_depend>asio_cmake_module</buildtool_depend>
 
-  <depend>asio</depend>
+  <build_depend>asio</build_depend>
+
   <depend>rclcpp</depend>
   <depend>rclcpp_components</depend>
 
@@ -21,6 +22,8 @@
   <depend>off_highway_premium_radar_msgs</depend>
   <depend>sensor_msgs</depend>
   <depend>std_msgs</depend>
+
+  <build_export_depend>asio</build_export_depend>
 
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
